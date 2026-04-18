@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Kicks Hub to place orders or ask questions about available footwear.">
+  <title>Contact | Kicks Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html" aria-label="Kicks Hub home">
+        <span>Kicks</span> Hub
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a class="is-active" href="contact.html">Contact</a>
+      </nav>
+      <a class="nav-icon" href="shop.html" aria-label="Browse shop">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span data-product-count>12</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Talk to Kicks Hub</p>
+        <h1>Questions, orders, or style help? We’re one message away.</h1>
+        <p>Reach out through the contact form, phone, or WhatsApp and we’ll help you find the right pair.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-card">
+          <p class="eyebrow">Contact details</p>
+          <h2>Let’s help you shop faster</h2>
+          <div class="contact-list">
+            <a href="tel:+2348034953157" data-business-call>
+              <i class="fa-solid fa-phone-volume"></i>
+              <span data-business-phone>+234 803 495 3157</span>
+            </a>
+            <a href="mailto:hello@kickshub.store">
+              <i class="fa-solid fa-envelope"></i>
+              <span>hello@kickshub.store</span>
+            </a>
+            <a href="https://wa.me/2348034953157" target="_blank" rel="noreferrer" data-whatsapp-link>
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Order on WhatsApp</span>
+            </a>
+          </div>
+          <div class="social-links social-links-contact">
+            <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-grid">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your full name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+          </div>
+          <label>
+            Message
+            <textarea name="message" rows="6" placeholder="Tell us the kind of footwear you want..." required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html"><span>Kicks</span> Hub</a>
+        <p>Stylish and affordable footwear for every step.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="social-links">
+        <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/2348034953157" target="_blank" rel="noreferrer" aria-label="WhatsApp" data-whatsapp-link><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-current-year></span> Kicks Hub. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
